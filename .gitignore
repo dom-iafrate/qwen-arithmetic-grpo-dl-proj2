@@ -1,0 +1,59 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+.ipython/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary training files
+checkpoint-*/
+**/checkpoint-*/
+wandb/
+runs/
+logs/
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Temporary logs
+*.log
+*.out
+*.err
+
+# Temporary archives
+*.zip
+*.tar.gz
+
+# LaTeX compilation files
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Keep final model checkpoints, results, and figures
+!checkpoints/
+!figures/
+!submissions/
+!results/
