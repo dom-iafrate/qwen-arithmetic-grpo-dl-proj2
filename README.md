@@ -157,4 +157,4 @@ Training logs and figures are retained to document model performance. The succes
 - Hugging Face Transformers, PEFT, and TRL documentation.
 - NYU Deep Learning Project 2 assignment and starter code.
 
-Claude was used to help develop the structured SFT and GRPO training scripts. ChatGPT was used for debugging, experiment organization, and documentation assistance. All reported scores were obtained from our own training runs and Kaggle submissions.
+All network code in this repository is written specifically for this course project.
